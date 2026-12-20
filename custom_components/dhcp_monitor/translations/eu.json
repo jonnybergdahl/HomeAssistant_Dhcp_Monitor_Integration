@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "DHCP Monitor",
+        "description": "DHCP Monitor konfiguratu nahi duzu?"
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "DHCP Monitor-en instantzia bakarra onartzen da."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "dhcp_device": {
+        "name": "DHCP gailua {index}"
+      }
+    }
+  }
+}
