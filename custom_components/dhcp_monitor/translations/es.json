@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "DHCP Monitor",
+        "description": "¿Quieres configurar DHCP Monitor?"
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Solo se permite una instancia de DHCP Monitor."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "dhcp_device": {
+        "name": "Dispositivo DHCP {index}"
+      }
+    }
+  }
+}
